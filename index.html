@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Brother Supermarket | Online Shopping</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="My Brother Supermarket home">
+      <span class="brand-mark">MB</span>
+      <span>MY BROTHER <strong>SUPERMARKET</strong><small>Nyilale Ha Nyamenle</small></span>
+    </a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+    </nav>
+    <button 
+    class="cart-button" 
+     id="cartToggle" 
+    type="button">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY BROTHER SUPERMARKET</p>
+        <h1>Your everyday shopping, <span>made easy.</span></h1>
+        <p>Shop groceries, cooking essentials and personal care products from the comfort of your home.</p>
+        <a class="primary-button" href="#shop">Shop products</a>
+      </div>
+      <div class="hero-stamp"><span>GREAT VALUE</span><strong>EVERY<br />DAY</strong><small>SHOP WITH US</small></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR STORE</p><h2>Shop our products</h2></div>
+        <label class="search-wrap"><span class="visually-hidden">Search products</span><input id="searchInput" type="search" placeholder="Search products..." /></label>
+      </div>
+      <div class="filters" id="categoryFilters">
+        <button class="filter active" data-category="All">All products</button>
+        <button class="filter" data-category="Groceries">Groceries</button>
+        <button class="filter" data-category="Canned Foods">Canned foods</button>
+        <button class="filter" data-category="Cooking Essentials">Cooking essentials</button>
+        <button class="filter" data-category="Personal Care">Personal care</button>
+        <button class="filter" data-category="Beverages">Beverages</button>
+      </div>
+      
+
+<div class="product-grid" id="productGrid">
+
+    
+    <div class="product-card">
+        <div class="product-image">
+         
+            <img class="image-1" src="./images/Rice.jpg" alt="Rice">
+        </div>
+        <div class="product-info">
+            <h3>Jasmine Fragrant Rice</h3>
+            <p class="price">GH₵180.00</p>
+            <button class="add-button" onclick="addToCart(1)">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+
+    
+    <div class="product-card">
+        <div class="product-image">
+            <img class="image-2" src="./images/tomato.jpg" alt="Tomato Mix">
+        </div>
+        <div class="product-info">
+            <h3>HonDi Tomato Mix</h3>
+            <p class="price">GH₵25.00</p>
+            <button class="add-button" onclick="addToCart(2)">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+
+    
+    <div class="product-card">
+        <div class="product-image">
+            <img class="image-3" src="./images/oil.jpg" alt="Cooking Oil">
+        </div>
+        <div class="product-info">
+            <h3>Cooking Oil</h3>
+            <p class="price">GH₵75.00</p>
+            <button class="add-button" onclick="addToCart(3)">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+
+    
+    <div class="product-card">
+        <div class="product-image">
+            <img class="image-4" src="./images/Cosmetics.jpg" alt="Cosmetics">
+        </div>
+        <div class="product-info">
+            <h3>Personal Care Products</h3>
+            <p class="price">GH₵35.00</p>
+            <button class="add-button" onclick="addToCart(4)">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+    <div class="product-card">
+      <div class="product-image">
+         <img class="image-5" src="./images/pomade.jpg" alt="Skin-care">
+      </div>
+      <div class="product-info">
+        <h3>Skin care products</h3>
+        <p class="price">GH₵60.00</p>
+        <button class="add-button" onclick="addTocart(5)">
+          Add To Cart
+        </button>
+      </div>
+    </div>
+    <div class="product-card">
+       <div class="product-image">
+        <img class="image-6" src="./images/snacs.jpg" alt="Snacks">
+       </div>
+       <div class="product-info">
+        <h3>Snacks</h3>
+        <p class="price">GH₵10.00</p>
+        <button class="add-button" onclick="addTochart(6)">
+          Add To Cart
+        </button>
+       </div>
+    </div>
+    <div class="product-card">
+      <div class="product-image">
+        <img class="image-7" src="./images/soft-drinks.jpg" alt="Drinks">
+      </div>
+      <d1iv class="product-info">
+        <h3> Soft-drinks</h3>
+        <p class="price">GH₵20.00</p>
+        <button class="add-button" onclick="addToCart(7)">
+          Add to Cart
+        </button>
+      </d1iv>
+    </div>
+    <div class="product-card">
+      <div class="product-image">
+        <img class="image-8" src="./images/Spicies.jpg" alt="Spices">
+      </div>
+      <d1iv class="product-info">
+        <h3> Spices</h3>
+        <p class="price">GH₵5.00</p>
+        <button class="add-button" onclick="addToCart(8)">
+          Add to Cart
+        </button>
+      </d1iv>
+    </div>
+    <div class="product-card">
+      <div class="product-image">
+        <img class="image-9" src="./images/water.jpg" alt="Water">
+      </div>
+      <d1iv class="product-info">
+        <h3> Water</h3>
+        <p class="price">GH₵20.00</p>
+        <button class="add-button" onclick="addToCart(9)">
+          Add to Cart
+        </button>
+      </d1iv>
+    </div>
+    <div class="product-card">
+      <div class="product-image">
+        <img class="image-10" src="./images/Heineken.jpg" alt="Alcoholic Drinks">
+      </div>
+      <d1iv class="product-info">
+        <h3> Alchoholic-drinks</h3>
+        <p class="price">GH₵20.00</p>
+        <button class="add-button" onclick="addToCart(10)">
+          Add to Cart
+        </button>
+      </d1iv>
+    </div>
+    <div class="product-card">
+      <div class="product-image">
+        <img class="image-11" src="./images/biscuits.jpg" alt="Biscuits">
+      </div>
+      <d1iv class="product-info">
+        <h3> Biscuits</h3>
+        <p class="price">GH₵15.00</p>
+        <button class="add-button" onclick="addToCart(11)">
+          Add to Cart
+        </button>
+      </d1iv>
+    </div>
+    <div class="product-card">
+      <div class="product-image">
+        <img class="image-12" src="./images/drinks.jpg" alt="Drinks">
+      </div>
+      <d1iv class="product-info">
+        <h3> Soft-drinks</h3>
+        <p class="price">GH₵8.00</p>
+        <button class="add-button" onclick="addToCart(12)">
+          Add to Cart
+        </button>
+      </d1iv>
+    </div>
+</div>
+
+    </section> 
+
+    <section class="about-section" id="about">
+      <div><p class="eyebrow">ABOUT US</p><h2>Shopping made simple.</h2></div>
+      <p>My Brother Supermarket brings everyday shopping essentials together in one convenient place. Browse the products, add your choices to the cart and review your order before checkout.</p>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-heading"><h2>Your cart</h2><button id="closeCart" class="close-button" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-footer"><div class="total-line"><span>Total</span><strong id="cartTotal">GH₵0.00</strong></div><button id="checkoutButton" class="checkout-button">Proceed to checkout</button>
+    <p class="demo-note">Demo checkout: no real payment will be collected.</p></div>
+  </aside>
+  <div class="page-shade" id="pageShade"></div>
+  <footer>
+    <div class="footer">
+    
+    <h3> Contact Us </h3>
+    <p>Phone: 
+      <a href="tel: +233 000 000 0000">+2330000000000</a>
+    </p>
+    <p> Email:
+      <a href="mailto:mybrothersupermarket@gmail.com">mybrothersupermarket@gmail.com</a>
+    </p>
+    </div>
+    <p>© <span id="year"></span> My Brother Supermarket. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
