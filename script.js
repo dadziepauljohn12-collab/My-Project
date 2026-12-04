@@ -6,7 +6,7 @@ const products = [
     category: "Groceries",
     description: "Rice for everyday family meals.",
     price: 180,
-    image: "./images/Rice.jpg"
+    image: "Rice.jpg"
   },
   {
     id: 2,
@@ -14,7 +14,7 @@ const products = [
     category: "Canned Foods",
     description: "Canned tomato mix for cooking.",
     price: 25,
-    image: "./images/tomato.jpg"
+    image: "tomato.jpg"
   },
   {
     id: 3,
@@ -22,7 +22,7 @@ const products = [
     category: "Cooking Essentials",
     description: "Quality cooking oil for your kitchen.",
     price: 75,
-    image: "./images/oil.jpg"
+    image: "oil.jpg"
   },
   {
     id: 4,
@@ -30,7 +30,7 @@ const products = [
     category: "Personal Care",
     description: "Toothpaste, toothbrushes and other care items.",
     price: 20,
-    image: "./images/Cosmetics.jpg"
+    image: "Cosmetics.jpg"
   },
   {
     id: 5,
@@ -38,7 +38,7 @@ const products = [
     category: "Personal Care",
     description: "Moisturizers, cleansers and other skin care items.",
     price: 60,
-    image: "./images/pomade.jpg"
+    image: "pomade.jpg"
   },
   {
     id: 6,
@@ -46,7 +46,7 @@ const products = [
     category: "Groceries",
     description: "Delicious snacks for any time of the day.",
     price: 10,
-    image: "./images/snacs.jpg"
+    image: "snacs.jpg"
   },
   {
     id: 7,
@@ -54,7 +54,7 @@ const products = [
     category: "Beverages",
     description: "Refreshing soft drinks for any occasion.",
     price: 15,
-    image: "./images/soft-drinks.jpg"
+    image: "soft-drinks.jpg"
   },
   {
     id: 8,
@@ -62,7 +62,7 @@ const products = [
     category: "Groceries",
     description: "A variety of spices for your cooking needs.",
     price: 5,
-    image: "./images/Spicies.jpg"
+    image: "Spicies.jpg"
   },
   {
     id: 9 ,
@@ -70,7 +70,7 @@ const products = [
     category: "Beverages",
     description: "Bottled water for hydration.",
     price: 10,
-    image: "./images/water.jpg"
+    image: "water.jpg"
   },
   {
     id: 10,
@@ -78,7 +78,7 @@ const products = [
     category: "Beverages",
     description: "Variety of alcoholic beverages.",
     price: 20,
-    image: "./images/Heineken.jpg"
+    image: "Heineken.jpg"
   },
   {
     id:11,
@@ -86,7 +86,7 @@ const products = [
     category: "Groceries",
     description: "Delicious creamed biscuits for any time of the day.",
     price: 15,
-    image: "./images/biscuits.jpg"
+    image: "biscuits.jpg"
   },
   {
     id:12,
@@ -94,7 +94,7 @@ const products = [
     category: "Beverages",
     description: "Refreshing drinks for any occasion.",
     price: 15,
-    image: "./images/drinks.jpg"
+    image: "drinks.jpg"
   },
 ];
 
